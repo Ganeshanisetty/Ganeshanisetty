@@ -1,92 +1,59 @@
-<h1 align="center">Hi, I'm Ganesh Anisetty 👋</h1>
+# Hi, I'm Ganesh Anisetty
 
-<h3 align="center">Junior Data Scientist · AI / ML Engineer</h3>
+I'm finishing an MSc in Artificial Intelligence at the University of East London and working as a Junior AI Intern on an industrial placement. I build machine learning and data projects in Python, mostly with text and large datasets.
 
-<p align="center">
-  MSc Artificial Intelligence @ University of East London · London, UK<br/>
-  I build production AI & machine-learning systems — NLP, Computer Vision & Big-Data pipelines.
-</p>
+**I'm looking for junior data science, AI and machine learning engineering roles in the UK from 2027.**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/anisettyganesh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:anisettyganesh@outlook.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/anisettyganesh) · [anisettyganesh@outlook.com](mailto:anisettyganesh@outlook.com) · London, UK
 
----
+## Projects
 
-### 🧑‍💻 About Me
+### [Email support system with AI agents](https://github.com/Ganeshanisetty/email-support-agents)
 
-- 🎓 **MSc Artificial Intelligence** at the **University of East London** (2025–2027)
-- 🤖 **Junior AI Intern @ Dhali IT Consultancy** — applied Generative AI & ML in Python
-- 🔬 I build **end-to-end ML systems**: data → models → evaluation → deployment
-- 🧠 Core stack: **Python · Machine Learning · PySpark · NLP · Computer Vision · LLM workflows**
-- 📍 Based in **London, UK** — open to **Junior Data Scientist / AI–ML Engineer** roles
-- 📫 Reach me at **anisettyganesh@outlook.com**
+Reads customer emails, decides how urgent they are, then replies or passes them to a person. A classifier (82.8% accuracy) makes the first decision and an AI agent checks it. In one test, the agent caught a hacked account that the classifier had marked low priority.
 
----
+*Python, Flask, scikit-learn, n8n, LLM agents*
 
-### 🛠️ What I Work On
+### [San Francisco crime classification](https://github.com/Ganeshanisetty/sf-crime-spark)
 
-| Domain | Focus Areas |
+Sorts 878,049 police reports into 39 crime categories with Spark. The README explains why the accuracy is so high (99.8%) and what I would change to make the test harder. My part of a four-person project.
+
+*PySpark, Spark MLlib, NLTK*
+
+### [Amazon reviews feature engineering](https://github.com/Ganeshanisetty/amazon-reviews-spark)
+
+Turns raw review text into features for machine learning, and compares the speed of standard Python and Pandas functions in Spark. My part of a four-person project.
+
+*PySpark, Spark SQL, Pandas*
+
+### [Chest CT scan classification](https://github.com/Ganeshanisetty/chest-ct-classification)
+
+Uses transfer learning to sort CT images into three lung cancer types and normal scans. The model didn't generalise well to new images, and the README covers what went wrong and how I would fix it.
+
+*TensorFlow, Keras, MobileNetV2*
+
+### MSc dissertation: predicting customer satisfaction
+
+Compared five models, including BERT, on customer support conversations, then tested how well the results carried over to a different support channel. The code isn't public.
+
+*PyTorch, Hugging Face, scikit-learn*
+
+## Skills
+
+| Area | Tools |
 | --- | --- |
-| 🤖 **Machine Learning** | Classification & prediction, transfer learning, model evaluation & tuning |
-| 🗣️ **NLP** | Text classification, sentiment analysis, BERT / BiLSTM, LLM agent workflows |
-| 👁️ **Computer Vision** | CNNs, transfer learning (MobileNetV2), medical image classification |
-| 🧮 **Big Data** | PySpark pipelines, distributed ML, Parquet / ORC, feature engineering |
-| 🔐 **Secure Engineering** | Security-aware development & authentication |
+| Languages | Python, SQL |
+| Machine learning | scikit-learn, TensorFlow, PyTorch, Hugging Face |
+| Data | PySpark, Spark SQL, Pandas, NumPy |
+| AI applications | LLM agents, prompt design, n8n, Flask APIs |
 
----
+## Experience
 
-### 🚀 Featured Projects
+- **Junior AI Intern (industrial placement), Dhali Consultancies, London:** April 2026 to January 2027
+- **Security Analyst (part-time, remote), Hackry Security, India:** 2023 to present
 
-**🧠 Intelligent Email Support** — Production multi-agent system that classifies, analyses and answers customer email autonomously, escalating sensitive cases to humans. **82% live triage accuracy.**  
-*Tech: Scikit-learn · n8n · LLM agents*
+## Education and certificates
 
-**💬 Chatbot Satisfaction Prediction** *(MSc Dissertation)* — Comparative study of five ML / DL models predicting customer satisfaction from chatbot conversation text.  
-*Tech: NLP · BERT · BiLSTM*
-
-**🫁 Chest CT Disease Classifier** — Deep-learning classifier across four lung-disease categories using MobileNetV2 transfer learning.  
-*Tech: TensorFlow · CNN · Transfer Learning*
-
-**🚔 SF Crime — Big-Data ML** — Distributed pipeline classifying 878K San Francisco crime records with PySpark and a tuned Logistic Regression model.  
-*Tech: PySpark · Big Data · MLlib*
-
-**📊 Amazon Reviews Analytics** — Large-scale Spark analytics: window functions, statistical profiling, and Parquet vs ORC benchmarking.  
-*Tech: Apache Spark · NLP · Parquet*
-
----
-
-### 🧰 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ganeshanisetty&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ganeshanisetty&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
-</p>
-
----
-
-### 🎓 Education & Certifications
-
-- 🎓 **MSc Artificial Intelligence** — University of East London *(in progress)*
-- 🎓 **BSc Computer Science**
-- 📜 **Claude Code in Action** — Anthropic
-- 📜 **Ethical Hacking** · **AWS Administration**
-
----
-
-<p align="center"><i>Open to Junior Data Scientist / AI–ML Engineer roles in the UK — let's connect!</i></p>
+- **MSc Artificial Intelligence (with Industrial Placement), University of East London:** finishing January 2027
+- **BE Computer Science and Engineering, Anna University, India:** 2019 to 2023
+- **Certificates:** Claude Code in Action (Anthropic), Ethical Hacking, AWS Administration
