@@ -91,8 +91,8 @@ Uses transfer learning to sort CT images into three lung cancer types and normal
 
 ## Experience and education
 
-- **Junior AI Intern (industrial placement),** Dhali Consultancies, London
-- **Security Analyst (part-time, remote),** Hackry Security, India
+- **Junior AI Intern (industrial placement),** Dhali Consultancies, London, June 2026 to January 2027
+- **Security Analyst (part-time, remote),** Hackry Security, India, August 2023 to present
 - **MSc Artificial Intelligence (with Industrial Placement),** University of East London, finishing January 2027
 - **BE Computer Science and Engineering,** Anna University, India, 2019 to 2023
 
