@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Ganesh Anisetty, AI and Machine Learning Engineering. MSc Artificial Intelligence, University of East London.">
+<img src="assets/banner.svg" width="100%" alt="AI &amp; Machine Learning Engineering. Python, PyTorch, LLM Agents, PySpark. MSc Artificial Intelligence, University of East London.">
 
 I build AI and machine learning projects in Python, mostly with text, large datasets and AI agents. I'm finishing my MSc in Artificial Intelligence and working as a Junior AI Intern in London.
 
