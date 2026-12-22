@@ -1,8 +1,8 @@
-<img src="assets/banner.svg" width="100%" alt="Ganesh Anisetty, Junior Data Scientist and AI/ML Engineer. MSc Artificial Intelligence, University of East London.">
+<img src="assets/banner.svg" width="100%" alt="Ganesh Anisetty, AI and Machine Learning Engineering. MSc Artificial Intelligence, University of East London.">
 
-I build machine learning projects in Python, mostly with text, large datasets and AI agents. I'm finishing my MSc in Artificial Intelligence and working as a Junior AI Intern in London.
+I build AI and machine learning projects in Python, mostly with text, large datasets and AI agents. I'm finishing my MSc in Artificial Intelligence and working as a Junior AI Intern in London.
 
-**I'm looking for junior data science, AI and machine learning engineering roles in the UK from 2027.**
+**I'm looking for junior AI engineering and machine learning engineering roles in the UK from 2027.**
 
 <a href="https://www.linkedin.com/in/anisettyganesh"><img src="assets/button-linkedin.svg" alt="LinkedIn"></a>
 <a href="mailto:anisettyganesh@outlook.com"><img src="assets/button-email.svg" alt="Email me"></a>
