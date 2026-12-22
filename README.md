@@ -8,6 +8,12 @@ I'm finishing an MSc in Artificial Intelligence at the University of East London
 
 ## Projects
 
+### [Customer satisfaction prediction (MSc dissertation)](https://github.com/Ganeshanisetty/chatbot-satisfaction-prediction)
+
+Compares five models, from Random Forest to BERT, on 26,872 customer support messages. BERT scored highest (0.998 macro F1). Two of the simpler models did much worse on tweets, and the README explains what these scores do and don't show.
+
+*PyTorch, Hugging Face, scikit-learn*
+
 ### [Email support system with AI agents](https://github.com/Ganeshanisetty/email-support-agents)
 
 Reads customer emails, decides how urgent they are, then replies or passes them to a person. A classifier (82.8% accuracy) makes the first decision and an AI agent checks it. In one test, the agent caught a hacked account that the classifier had marked low priority.
@@ -31,12 +37,6 @@ Turns raw review text into features for machine learning, and compares the speed
 Uses transfer learning to sort CT images into three lung cancer types and normal scans. The model didn't generalise well to new images, and the README covers what went wrong and how I would fix it.
 
 *TensorFlow, Keras, MobileNetV2*
-
-### MSc dissertation: predicting customer satisfaction
-
-Compared five models, including BERT, on customer support conversations, then tested how well the results carried over to a different support channel. The code isn't public.
-
-*PyTorch, Hugging Face, scikit-learn*
 
 ## Skills
 
