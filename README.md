@@ -39,6 +39,30 @@ Reads customer emails, then replies or passes them to a person. In one test, the
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/label-ai-testing.svg" alt="AI testing">
+
+**[TrustBench](https://github.com/Ganeshanisetty/trustbench)**
+
+Sends the same prompt to several AI models and compares their answers, invented facts, speed and cost. Its test suite of 14 support tickets runs on sample replies for now.
+
+`Python` `LLM evaluation` `pytest` `GitHub Actions`
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/label-vision.svg" alt="Computer vision">
+
+**[Chest CT scan classification](https://github.com/Ganeshanisetty/chest-ct-classification)**
+
+Uses transfer learning to sort CT images into three lung cancer types and normal scans. The model didn't generalise well to new images, and the README covers what went wrong and how I would fix it.
+
+`TensorFlow` `Keras` `MobileNetV2`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <img src="assets/label-big-data.svg" alt="Big data">
 
 **[San Francisco crime classification](https://github.com/Ganeshanisetty/sf-crime-spark)**
@@ -57,19 +81,6 @@ Sorts 878,049 police reports into 39 categories with Spark. The README explains 
 Turns raw review text into features for machine learning, and compares two ways of running Python code in Spark. My part of a four-person project.
 
 `PySpark` `Spark SQL` `Pandas`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-<img src="assets/label-vision.svg" alt="Computer vision">
-
-**[Chest CT scan classification](https://github.com/Ganeshanisetty/chest-ct-classification)**
-
-Uses transfer learning to sort CT images into three lung cancer types and normal scans. The model didn't generalise well to new images, and the README covers what went wrong and how I would fix it.
-
-`TensorFlow` `Keras` `MobileNetV2`
 
 </td>
 </tr>
